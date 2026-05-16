@@ -1,0 +1,6 @@
+{
+  "name": "VALID FIT",
+  "description": "Premium inventory and customer management system for VALID FIT business. Features dashboard analytics, product management, and customer tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
